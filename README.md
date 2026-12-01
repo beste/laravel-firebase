@@ -24,7 +24,6 @@ A Laravel package for the [Firebase PHP Admin SDK](https://github.com/beste/fire
   - [Credentials with Arrays](#credentials-with-arrays)
 - [Usage](#usage)
   - [Multiple projects](#multiple-projects)
-- [Supported Versions](#supported-versions)
 - [License](#license)
 
 ## Installation
@@ -42,8 +41,8 @@ If you don't already have generated a Service Account, you can do so by followin
 official documentation pages at https://firebase.google.com/docs/admin/setup#initialize_the_sdk_in_non-google_environments.
 
 Once you have downloaded the Service Account JSON file, you can configure the package by specifying
-environment variables starting with `FIREBASE_` in your `.env` file. Usually, the following are
-required for the package to work:
+environment variables starting with `FIREBASE_` in your `.env` file. For example, if your Realtime
+Database URL cannot be derived from the project ID, set:
 
 ```
 # You can find the database URL for your project at
